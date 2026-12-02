@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Barbería San José — O Clássico Vive | Shopping Jardim Oriente, SJC</title>
+  <meta name="description" content="Barbería San José desde 2009 no Shopping Jardim Oriente, São José dos Campos. Cortes clássicos, degradê, barba com toalha quente e cuidados masculinos." />
+  <link rel="icon" type="image/png" href="assets/images/logo-san-jose.png" />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Oswald:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Header / Navigation -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="#inicio" class="brand" aria-label="Barbería San José - Início">
+        <img src="assets/images/logo-san-jose.png" alt="Logo Barbería San José Since 2009" class="brand-logo" />
+        <div class="brand-text">
+          <span class="brand-name">SAN JOSÉ</span>
+          <span class="brand-sub">BARBERÍA • SINCE 2009</span>
+        </div>
+      </a>
+
+      <nav class="main-nav" id="mainNav" aria-label="Navegação principal">
+        <a href="#servicos" class="nav-link">Serviços</a>
+        <a href="#experiencia" class="nav-link">A Barbearia</a>
+        <a href="#galeria" class="nav-link">Galeria</a>
+        <a href="#localizacao" class="nav-link">Horários &amp; Local</a>
+      </nav>
+
+      <div class="header-actions">
+        <div class="status-pill" id="headerStatus" aria-live="polite">
+          <span class="status-dot"></span>
+          <span class="status-label">Verificando horário...</span>
+        </div>
+        <button type="button" class="btn btn-gold btn-sm" data-open-booking>
+          Agendar
+        </button>
+        <button type="button" class="menu-toggle" id="menuToggle" aria-label="Abrir menu" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Drawer -->
+    <div class="mobile-nav" id="mobileNav" aria-hidden="true">
+      <a href="#servicos" class="mobile-nav-link">Serviços &amp; Valores</a>
+      <a href="#experiencia" class="mobile-nav-link">A Barbearia</a>
+      <a href="#galeria" class="mobile-nav-link">Galeria</a>
+      <a href="#localizacao" class="mobile-nav-link">Horários &amp; Localização</a>
+      <button type="button" class="btn btn-gold mobile-book-btn" data-open-booking>
+        Agendar Horário
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero" id="inicio">
+      <div class="hero-media">
+        <img src="assets/images/parede-classico-vive.jpg" alt="Parede Barbería San José - O Clássico Vive" class="hero-bg-img" />
+        <div class="hero-overlay"></div>
+      </div>
+
+      <div class="container hero-content">
+        <div class="hero-copy">
+          <p class="eyebrow">
+            <span class="eyebrow-line"></span>
+            SINCE 2009 • SHOPPING JARDIM ORIENTE • SJC
+          </p>
+          <h1 class="hero-title">
+            O CLÁSSICO <span class="serif-accent">VIVE.</span>
+          </h1>
+          <p class="hero-subtitle">
+            Tradição em navalha, toalha quente e cortes de precisão em São José dos Campos.
+            Um espaço feito para quem valoriza o cuidado impecável e o atendimento sem pressa.
+          </p>
+
+          <div class="hero-ctas">
+            <button type="button" class="btn btn-gold btn-lg" data-open-booking>
+              Agendar Horário
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            </button>
+            <a href="#servicos" class="btn btn-outline btn-lg">
+              Ver Serviços &amp; Valores
+            </a>
+          </div>
+        </div>
+
+        <aside class="hero-feature-card" aria-label="Destaque Barbería San José">
+          <div class="hero-card-img-wrap">
+            <img src="assets/images/barba-toalha-quente.jpg" alt="Atendimento de barba com toalha quente na Barbería San José" />
+            <span class="badge-floating">Toalha Quente</span>
+          </div>
+          <div class="hero-card-body">
+            <div class="hero-card-meta">
+              <span>Combo Cabelo + Barba</span>
+              <strong>R$ 115,00</strong>
+            </div>
+            <p>1h 30min • Lavagem gratuita incluída no corte</p>
+          </div>
+        </aside>
+      </div>
+
+      <!-- Bottom Quick Info Bar -->
+      <div class="hero-info-strip">
+        <div class="container hero-info-grid">
+          <div class="info-item">
+            <span class="info-label">Endereço</span>
+            <span class="info-value">Rua Andorra, 500 — Loja 224 (Shopping Jardim Oriente)</span>
+          </div>
+          <div class="info-item">
+            <span class="info-label">Seg a Sáb</span>
+            <span class="info-value">10:00 às 22:00</span>
+          </div>
+          <div class="info-item">
+            <span class="info-label">Domingo</span>
+            <span class="info-value">14:00 às 20:00</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="section services-section" id="servicos">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="eyebrow"><span class="eyebrow-line"></span>MENU DE SERVIÇOS</p>
+            <h2 class="section-title">PRECISÃO EM CADA <span class="serif-accent">DETALHE</span></h2>
+          </div>
+          <p class="section-desc">
+            Todos os cortes da Equipe San José incluem lavagem gratuita ao término do atendimento.
+            Escolha seu serviço abaixo para agendar diretamente.
+          </p>
+        </div>
+
+        <!-- Filter & Search Controls -->
+        <div class="services-toolbar">
+          <div class="filter-tabs" role="tablist" aria-label="Filtrar serviços por categoria">
+            <button type="button" class="filter-tab is-active" data-filter="todos" role="tab" aria-selected="true">Todos (11)</button>
+            <button type="button" class="filter-tab" data-filter="populares" role="tab" aria-selected="false">Populares</button>
+            <button type="button" class="filter-tab" data-filter="cabelo" role="tab" aria-selected="false">Cabelo</button>
+            <button type="button" class="filter-tab" data-filter="barba" role="tab" aria-selected="false">Barba</button>
+            <button type="button" class="filter-tab" data-filter="acabamento" role="tab" aria-selected="false">Acabamento &amp; Estética</button>
+          </div>
+
+          <div class="search-box">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+            <input type="search" id="serviceSearch" placeholder="Buscar serviços..." aria-label="Buscar serviços" />
+          </div>
+        </div>
+
+        <!-- Services Grid (Populated via JS for crisp filtering & booking integration) -->
+        <div class="services-grid" id="servicesGrid"></div>
+        <p class="empty-state" id="servicesEmpty" hidden>
+          Nenhum serviço encontrado para sua busca. Tente outro termo ou limpe o filtro.
+        </p>
+      </div>
+    </section>
+
+    <!-- Experience / About Section -->
+    <section class="section experience-section" id="experiencia">
+      <div class="container experience-grid">
+        <div class="experience-visuals">
+          <figure class="exp-photo exp-photo-main">
+            <img src="assets/images/ambiente-atendimento.jpg" alt="Interior da Barbería San José com equipe em atendimento" loading="lazy" />
+          </figure>
+          <figure class="exp-photo exp-photo-secondary">
+            <img src="assets/images/ferramentas-barbearia.jpg" alt="Navalha, pincel e máquina Wahl profissional" loading="lazy" />
+          </figure>
+          <div class="since-stamp" aria-hidden="true">
+            <img src="assets/images/logo-san-jose.png" alt="" />
+          </div>
+        </div>
+
+        <div class="experience-copy">
+          <p class="eyebrow"><span class="eyebrow-line"></span>DESDE 2009</p>
+          <h2 class="section-title">TRADIÇÃO QUE ATRAVESSA <span class="serif-accent">GERAÇÕES</span></h2>
+          <p class="lead-text">
+            Na Barbería San José, a barbearia clássica encontra o conforto moderno do Shopping Jardim Oriente.
+            Inspirados por grandes lendas e guiados pela técnica apurada, entregamos muito mais do que um corte:
+            um momento de pausa e cuidado genuíno.
+          </p>
+
+          <div class="pillars-list">
+            <div class="pillar-item">
+              <div class="pillar-num">01</div>
+              <div>
+                <h3>Ritual da Toalha Quente</h3>
+                <p>Preparação cuidadosa da pele e barba com toalha quente e navalha de precisão para um barbear rente e relaxante.</p>
+              </div>
+            </div>
+            <div class="pillar-item">
+              <div class="pillar-num">02</div>
+              <div>
+                <h3>Lavagem Cortesia no Corte</h3>
+                <p>Ao final de cada corte de cabelo da Equipe San José, oferecemos a lavagem gratuitamente para você sair pronto para qualquer compromisso.</p>
+              </div>
+            </div>
+            <div class="pillar-item">
+              <div class="pillar-num">03</div>
+              <div>
+                <h3>Comodidade no Jardim Oriente</h3>
+                <p>Localizada na Loja 224, com horário estendido até às 22h de segunda a sábado e atendimento também aos domingos.</p>
+              </div>
+            </div>
+          </div>
+
+          <button type="button" class="btn btn-gold" data-open-booking>
+            Reservar Minha Cadeira
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="section gallery-section" id="galeria">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="eyebrow"><span class="eyebrow-line"></span>NOSSO TRABALHO</p>
+            <h2 class="section-title">CORTES, BARBA &amp; <span class="serif-accent">AMBIENTE</span></h2>
+          </div>
+          <p class="section-desc">
+            Cada acabamento reflete o padrão San José. Clique em qualquer foto para ampliar.
+          </p>
+        </div>
+
+        <div class="gallery-grid" id="galleryGrid">
+          <button type="button" class="gallery-item gallery-tall" data-gallery-src="assets/images/corte-fade-barba.jpg" data-gallery-caption="Degradê limpo com barba desenhada na navalha">
+            <img src="assets/images/corte-fade-barba.jpg" alt="Corte degradê com barba desenhada" loading="lazy" />
+            <span class="gallery-caption">Fade &amp; Barba</span>
+          </button>
+
+          <button type="button" class="gallery-item" data-gallery-src="assets/images/corte-classico.jpg" data-gallery-caption="Corte clássico estruturado com acabamento em degradê suave">
+            <img src="assets/images/corte-classico.jpg" alt="Corte masculino clássico" loading="lazy" />
+            <span class="gallery-caption">Corte Clássico</span>
+          </button>
+
+          <button type="button" class="gallery-item" data-gallery-src="assets/images/barba-navalha.jpg" data-gallery-caption="Barbear com toalha quente e navalha — Equipe San José">
+            <img src="assets/images/barba-navalha.jpg" alt="Barbeiro fazendo barba com navalha e toalha quente" loading="lazy" />
+            <span class="gallery-caption">Navalha &amp; Toalha Quente</span>
+          </button>
+
+          <button type="button" class="gallery-item gallery-tall" data-gallery-src="assets/images/corte-navalhado.jpg" data-gallery-caption="Fade navalhado com risco lateral preciso">
+            <img src="assets/images/corte-navalhado.jpg" alt="Corte degradê navalhado com risco" loading="lazy" />
+            <span class="gallery-caption">Fade Navalhado</span>
+          </button>
+
+          <button type="button" class="gallery-item" data-gallery-src="assets/images/barba-sorriso.jpg" data-gallery-caption="Atendimento descontraído e acabamento impecável">
+            <img src="assets/images/barba-sorriso.jpg" alt="Barbeiro aparando barba de cliente sorrindo" loading="lazy" />
+            <span class="gallery-caption">Estilo &amp; Resenha</span>
+          </button>
+
+          <button type="button" class="gallery-item" data-gallery-src="assets/images/parede-classico-vive.jpg" data-gallery-caption="Barbería San José — O Clássico Vive">
+            <img src="assets/images/parede-classico-vive.jpg" alt="Decoração Barbería San José com quadros de lendas" loading="lazy" />
+            <span class="gallery-caption">O Clássico Vive</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Hours & Location Section -->
+    <section class="section location-section" id="localizacao">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="eyebrow"><span class="eyebrow-line"></span>VISITE A SAN JOSÉ</p>
+            <h2 class="section-title">HORÁRIOS &amp; <span class="serif-accent">LOCALIZAÇÃO</span></h2>
+          </div>
+          <p class="section-desc">
+            Aberto todos os dias da semana no Shopping Jardim Oriente, em São José dos Campos.
+          </p>
+        </div>
+
+        <div class="location-grid">
+          <!-- Hours Card -->
+          <div class="card hours-card">
+            <div class="card-head">
+              <div>
+                <h3 class="card-title">Horário de Funcionamento</h3>
+                <p class="card-subtitle" id="hoursLiveText">Atendimento todos os dias</p>
+              </div>
+              <div class="status-pill" id="hoursStatus">
+                <span class="status-dot"></span>
+                <span class="status-label">...</span>
+              </div>
+            </div>
+
+            <ul class="hours-list" id="hoursList">
+              <li data-day="0"><span>Domingo</span><strong>14:00 – 20:00</strong></li>
+              <li data-day="1"><span>Segunda-feira</span><strong>10:00 – 22:00</strong></li>
+              <li data-day="2"><span>Terça-feira</span><strong>10:00 – 22:00</strong></li>
+              <li data-day="3"><span>Quarta-feira</span><strong>10:00 – 22:00</strong></li>
+              <li data-day="4"><span>Quinta-feira</span><strong>10:00 – 22:00</strong></li>
+              <li data-day="5"><span>Sexta-feira</span><strong>10:00 – 22:00</strong></li>
+              <li data-day="6"><span>Sábado</span><strong>10:00 – 22:00</strong></li>
+            </ul>
+
+            <div class="hours-footer">
+              <button type="button" class="btn btn-gold btn-full" data-open-booking>
+                Agendar Horário Agora
+              </button>
+            </div>
+          </div>
+
+          <!-- Address & Map Card -->
+          <div class="card map-card">
+            <div class="address-header">
+              <div>
+                <span class="address-tag">Shopping Jardim Oriente • Loja 224</span>
+                <h3 class="card-title">Rua Andorra, 500, Loja 224</h3>
+                <p class="address-detail">Jardim América • CEP 12235-050 • São José dos Campos – SP</p>
+              </div>
+            </div>
+
+            <div class="map-embed-wrap">
+              <iframe
+                title="Mapa da Barbería San José - Shopping Jardim Oriente"
+                src="https://www.google.com/maps?q=Rua%20Andorra,%20500%20Shopping%20Jardim%20Oriente%20S%C3%A3o%20Jos%C3%A9%20dos%20Campos&output=embed"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+                allowfullscreen>
+              </iframe>
+            </div>
+
+            <div class="address-actions">
+              <a
+                href="https://www.google.com/maps/search/?api=1&query=Rua+Andorra+500+Shopping+Jardim+Oriente+Sao+Jose+dos+Campos+12235-050"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-gold"
+              >
+                Abrir no Google Maps
+              </a>
+              <button type="button" class="btn btn-outline" id="copyAddressBtn">
+                Copiar Endereço
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="assets/images/logo-san-jose.png" alt="Logo Barbería San José" class="footer-logo" />
+        <div>
+          <strong>BARBERÍA SAN JOSÉ</strong>
+          <p>O Clássico Vive • Since 2009</p>
+        </div>
+      </div>
+
+      <div class="footer-info">
+        <p>Rua Andorra, 500, Loja 224 — Shopping Jardim Oriente</p>
+        <p>CEP 12235-050 • São José dos Campos – SP</p>
+      </div>
+
+      <div class="footer-links">
+        <a href="#servicos">Serviços</a>
+        <a href="#experiencia">Sobre</a>
+        <a href="#galeria">Galeria</a>
+        <a href="#localizacao">Horários</a>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>&copy; <span id="currentYear"></span> Barbería San José. Todos os direitos reservados.</p>
+    </div>
+  </footer>
+
+  <!-- Interactive Booking Modal -->
+  <div class="modal-backdrop" id="bookingModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="bookingModalTitle">
+    <div class="modal-panel">
+      <div class="modal-header">
+        <div>
+          <p class="eyebrow"><span class="eyebrow-line"></span>RESERVA ONLINE</p>
+          <h2 id="bookingModalTitle">Agendar na San José</h2>
+        </div>
+        <button type="button" class="icon-close" id="closeBookingModal" aria-label="Fechar modal">&times;</button>
+      </div>
+
+      <form id="bookingForm" class="booking-form">
+        <div class="form-group">
+          <label for="bookingService">Serviço</label>
+          <select id="bookingService" required></select>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="bookingBarber">Profissional</label>
+            <select id="bookingBarber">
+              <option value="Equipe San José (Sem preferência)">Equipe San José (Sem preferência)</option>
+              <option value="Barbeiro Ricardo">Barbeiro Ricardo</option>
+              <option value="Beto Oliver">Beto Oliver</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="bookingDate">Data</label>
+            <input type="date" id="bookingDate" required />
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label>Horário Disponível <span class="label-hint" id="slotHint"></span></label>
+          <div class="time-slots" id="timeSlots" role="radiogroup" aria-label="Escolha um horário"></div>
+          <input type="hidden" id="bookingTime" required />
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="clientName">Seu Nome</label>
+            <input type="text" id="clientName" placeholder="Ex: João Silva" required />
+          </div>
+          <div class="form-group">
+            <label for="clientPhone">WhatsApp / Telefone</label>
+            <input type="tel" id="clientPhone" placeholder="(12) 99999-9999" required />
+          </div>
+        </div>
+
+        <div class="booking-summary-bar" id="bookingSummaryBar">
+          <div>
+            <span class="summary-label">Total estimado</span>
+            <strong id="summaryPrice">R$ 75,00</strong>
+          </div>
+          <span class="summary-duration" id="summaryDuration">1h</span>
+        </div>
+
+        <button type="submit" class="btn btn-gold btn-full btn-lg">
+          Confirmar Pré-Agendamento
+        </button>
+      </form>
+
+      <!-- Booking Confirmation View -->
+      <div class="booking-confirmation" id="bookingConfirmation" hidden>
+        <div class="confirm-icon" aria-hidden="true">✓</div>
+        <h3>Solicitação Confirmada!</h3>
+        <p class="confirm-subtitle">Seu horário foi reservado na Barbería San José.</p>
+        <div class="confirm-details" id="confirmDetails"></div>
+        <div class="confirm-actions">
+          <button type="button" class="btn btn-gold btn-full" id="copyBookingBtn">Copiar Resumo do Agendamento</button>
+          <button type="button" class="btn btn-outline btn-full" id="newBookingBtn">Fazer Outro Agendamento</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Gallery Lightbox Modal -->
+  <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Visualização de foto">
+    <button type="button" class="lightbox-close" id="lightboxClose" aria-label="Fechar foto">&times;</button>
+    <button type="button" class="lightbox-nav lightbox-prev" id="lightboxPrev" aria-label="Foto anterior">&#8249;</button>
+    <figure class="lightbox-figure">
+      <img src="" alt="" id="lightboxImg" />
+      <figcaption id="lightboxCaption"></figcaption>
+    </figure>
+    <button type="button" class="lightbox-nav lightbox-next" id="lightboxNext" aria-label="Próxima foto">&#8250;</button>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
